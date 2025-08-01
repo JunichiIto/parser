@@ -3,6 +3,9 @@
 module Parser
   class << self
     def warn_syntax_deviation(feature, version)
+      puts "warn_syntax_deviation ========"
+      puts caller.join("\n")
+      puts "warn_syntax_deviation ========"
       warn "warning: parser/current is loading #{feature}, which recognizes " \
         "#{version}-compliant syntax, but you are running #{RUBY_VERSION}.\n" \
         "Please see https://github.com/whitequark/parser#compatibility-with-ruby-mri."
